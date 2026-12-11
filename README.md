@@ -18,7 +18,7 @@ options and automatic pause when the browser tab is hidden).
 2. **Interactive Candlestick Chart** — 30-minute OHLCV candles rendered with
    `lightweight-charts` on a parchment canvas, with a live price ticker, %-change
    indicator, **`1H / 4H / 1D / 1W / 1M`** range selectors, and a live crosshair OHLCV
-   + execution tooltip readout.
+   execution tooltip readout.
 3. **Trade Execution Markers** — Buy/Sell markers plotted directly on the
    chart at their exact time and price, merged and capped so the chart stays
    readable as new trades arrive.
